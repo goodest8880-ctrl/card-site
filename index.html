@@ -132,7 +132,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
         <span><span class="text-sm text-white/85">추천 글 · 교사 소성현의 연수 노트(feat.AI)</span><span class="disp mt-1 block text-2xl font-bold">블로그에서 최신 연수 이야기 읽기</span></span>
         <span class="rounded-full bg-white px-5 py-3 font-medium text-[#0e4a5c]">글 읽기 →</span>
       </a>
-      <div id="linkGrid" class="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="linkGrid" class="mt-4 grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
     </div>
   </section>
 
@@ -191,8 +191,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
     ['지식샘터 운영 강좌','함께학교 지식샘터에서 운영 중인 연수 강좌','https://educator.edunet.net/search.php?type=all&searchValue=%EC%86%8C%EC%84%B1%ED%98%84&sKeyword=allkeyword&studyStart=&timeStart=00&timeMinuteStart=00&studyEnd=&timeEnd=00&timeMinuteEnd=00','연수'],
     ['1분소쌤 유튜브','1분소쌤 유튜브 채널','https://www.youtube.com/channel/UC8M0NUVGINCQJnH7c4a_Ygw','YouTube'],
     ['그림현상소 유튜브','그림현상소 채널','https://www.youtube.com/@%EA%B7%B8%EB%A6%BC%ED%98%84%EC%83%81%EC%86%8C','YouTube'],
-    ['교사 소성현의 연수 노트(feat.AI)','네이버 블로그','https://blog.naver.com/8880so','Blog'],
-    ['오늘배움','에듀테크 문의 및 결제','https://learntoday.co.kr','문의']
+    ['교사 소성현의 연수 노트(feat.AI)','네이버 블로그','https://blog.naver.com/8880so','Blog']
   ];
   document.getElementById('linkGrid').innerHTML = links.map(([t,d,u,tag]) =>
     `<a href="${u}" target="_blank" rel="noopener" class="card group soft rounded-2xl p-6 flex flex-col gap-3 min-h-[150px]">
